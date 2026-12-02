@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Your Fallout 4 Modlist Name",
+    "description": "A short summary of your Fallout 4 modpack.",
+    "author": "YourName",
+    "maintainers": [
+      "github/YourGitHubUsername"
+    ],
+    "game": "fallout4",
+    "tags": [],
+    "nsfw": false,
+    "image_contains_title": false,
+    "force_down": false,
+    "links": {
+      "image": "https://githubusercontent.com",
+      "readme": "https://github.com",
+      "download": "YOUR_DIRECT_DOWNLOAD_LINK_TO_THE_WABBAJACK_FILE",
+      "machineURL": "YourUniqueListName"
+    },
+    "download_metadata": {
+      "Hash": "PASTE_HASH_FROM_WABBAJACK_META_JSON",
+      "Size": 12345678,
+      "NumberOfArchives": 50,
+      "SizeOfArchives": 987654321,
+      "NumberOfInstalledFiles": 1000,
+      "SizeOfInstalledFiles": 1234567890
+    },
+    "version": "0.1.0.0"
+  }
+]
